@@ -77,7 +77,7 @@
     - Reactive Kinect Joint Visuallizer
     - Mincraft AR
   - 3DCG & Digital Art
-    - Sphyr Project
+    - Sphyr & 異形頭アバター(早く名前つけろ)
     - ローポロモデル色々
     - レンダリング済み作品色々
   - Web
@@ -85,5 +85,17 @@
   - その他
     - Bez2Fun
     - efffort renderer
+    - Patris Bot
 
 ## ポートフォリオの位置づけと他のコンテンツとの関係
+
+自分が管理するコンテンツを「にーLab」という括りでブランディングしたい。
+例えば以下のようなブランディングが考えられる。
+
+|名称|内容|
+|:---|:---|
+|にーlab|本ポートフォリオ|
+|にーlab.article|執筆記事|
+|にーlab.studio|成果物の中でも割とメディアアートに近い物をまとめたブランド|
+|にーlab.blog|はてなブログ|
+|にーlab.book|執筆した本(予定)|
