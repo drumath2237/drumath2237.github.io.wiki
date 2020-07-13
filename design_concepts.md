@@ -41,4 +41,48 @@
 
 ### どんなコンテンツを置くか
 
+欲しいコンテンツを雑に列挙する。
+
+- 今までの経歴
+  - 案件一覧
+  - バイト・インターン一覧
+  - 登壇イベントなど
+  - 執筆記事
+- スキルセット一覧表みたいなもの
+  - 箇条書きよりブレストっぽくグラフィカルに表したい？
+- 学歴
+  - 高校
+  - 大学
+- 紹介文
+  - テキトーな紹介文
+  - 技術的な興味領域
+  - 趣味
+- 利用サービスへのリンク
+  - Github
+  - Twitter
+  - Qiita
+  - SpeakerDeck
+  - Youtube
+  - はてなブログ
+  - Watnedly
+- 成果物一覧ページ
+  - Unity
+    - K4A PointCloud
+    - VFX Samples & VJ VFX
+    - Reactive Kinect Skeleton Extentsion
+    - 情特のモーションキャプチャプロジェクト
+    - Azure Kinect VMC Tracker
+    - Lowpoly Forest RPG Scene
+    - Reactive Kinect Joint Visuallizer
+    - Mincraft AR
+  - 3DCG & Digital Art
+    - Sphyr Project
+    - ローポロモデル色々
+    - レンダリング済み作品色々
+  - Web
+    - Hololibe Now Server
+  - その他
+    - Bez2Fun
+    - efffort renderer
+
 ### ポートフォリオの位置づけと他のコンテンツとの関係
